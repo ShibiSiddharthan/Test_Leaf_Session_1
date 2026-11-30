@@ -1,9 +1,9 @@
 function numtype(num){
     if (num >0){
-        return "postive number"
+        return "positive number"
     }
     else if (num <0){
-        return " negative number"
+        return "negative number"
     }
     else{
         return "zero"
