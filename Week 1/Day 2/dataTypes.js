@@ -1,19 +1,21 @@
-var firstName ="Shibi"
+//Declare variables using let
+
+let firstName ="Shibi"
 console.log(firstName)
 console.log(typeof firstName)
 
-var companyName ="Sm Traders"
+let companyName ="Sm Traders"
 console.log(companyName);
 console.log(typeof companyName);
 
-var mobileNumber = 7845961423
+let mobileNumber = 7845961423
 console.log(mobileNumber);
 console.log(typeof mobileNumber);
 
-var isAutomation = false
+let isAutomation = false
 console.log(isAutomation);
 console.log(typeof isAutomation);
 
-var  hasPlaywright =
+let  hasPlaywright =
 console.log(hasPlaywright);
 console.log(typeof hasPlaywright);
